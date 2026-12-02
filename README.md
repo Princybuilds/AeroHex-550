@@ -67,11 +67,8 @@ The project hardware can be understood through the following major subsystems:
 ##  Working Principle
 
 The hexacopter is designed around six independently controlled motor positions.
-
 The flight-control system processes sensor and control inputs and manages the propulsion system through the ESC interfaces.
-
 The GPS and radio receiver provide navigation related and pilot control inputs, respectively.
-
 The six-motor arrangement provides the propulsion platform for the UAV.
 
 ##  Firmware and Configuration Context
