@@ -35,7 +35,7 @@ This repository documents the physical prototype, hardware components, connectio
 | 12  | Buzzer                   | Pixhawk buzzer                  |
 | 13  | Propellers               | 10×4.5 / 10×5                   |
 
-## 🔌 System Architecture
+## System Architecture
 
 The project hardware can be understood through the following major subsystems:
 
@@ -74,7 +74,7 @@ The GPS and radio receiver provide navigation related and pilot control inputs, 
 
 The six-motor arrangement provides the propulsion platform for the UAV.
 
-## 💻 Firmware and Configuration Context
+##  Firmware and Configuration Context
 
 The supplied connection reference mentions:
 
