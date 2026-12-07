@@ -25,7 +25,7 @@ This repository documents the physical prototype, hardware components, connectio
 | 2   | Flight Controller        | Pixhawk                         |
 | 3   | Brushless Motors         | 6 × A2212/6xx type              |
 | 4   | ESC                      | 6 × 30A class                   |
-| 5   | Battery                  | 22.2V (6S) LiPo                 |
+| 5   | Battery                  | 5500 mah 3s lipo                |
 | 6   | Power Distribution Board | S550 PDB                        |
 | 7   | Power Module             | Pixhawk-compatible power module |
 | 8   | GPS Module               | GPS module                      |
